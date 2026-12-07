@@ -1,0 +1,79 @@
+{
+  "name": "dsh-markdown-editor-typora-ru",
+  "version": "2.1.17-ru.1",
+  "description": "Русская версия Markdown-редактора MarkPilot (CodeMirror 6) для DeepSeek Harness: правый боковой редактор с предпросмотром в реальном времени, формулами KaTeX, диаграммами Mermaid, таблицами, хранением черновиков и публикацией в WeChat. Форк dsh-markdown-editor-typora 2.1.17 (MIT).",
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "icon": "./icon.png",
+  "files": [
+    "LICENSE",
+    "THIRD-PARTY-NOTICES.md",
+    "icon.png",
+    "cordis.patch.yml",
+    "core.json",
+    "host.json",
+    "host",
+    "lib",
+    "renderer-cm6",
+    "README.md",
+    "NOTICE.md",
+    "README.zh.md"
+  ],
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "markdown",
+    "editor",
+    "codemirror",
+    "russian",
+    "russification",
+    "ru"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.0-rc.2"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh": ">=0.2.0-rc.2"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "sync:core": "node scripts/sync-core.mjs",
+    "check:core": "node scripts/sync-core.mjs --check",
+    "sync:host": "node scripts/sync-host.mjs",
+    "check:host": "node scripts/sync-host.mjs --check",
+    "test": "node --test test/*.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ltmroberthk915/markpilot.git",
+    "directory": "dsh-markdown-editor-typora"
+  },
+  "homepage": "https://github.com/ltmroberthk915/markpilot/tree/main/dsh-markdown-editor-typora",
+  "bugs": {
+    "url": "https://github.com/ltmroberthk915/markpilot/issues"
+  },
+  "forkedFrom": "dsh-markdown-editor-typora@2.1.17"
+}

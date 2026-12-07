@@ -1,0 +1,9 @@
+# Байты файлов важны: плагин сверяет SHA-256 (host.json/core.json),
+# поэтому git не должен менять переводы строк.
+* -text
+*.png binary
+*.jpg binary
+*.exe binary
+*.ico binary
+*.zip binary
+*.7z binary

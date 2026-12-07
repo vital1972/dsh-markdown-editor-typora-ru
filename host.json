@@ -1,0 +1,90 @@
+{
+  "source": "../MarkPilot-CM6/shell",
+  "files": [
+    {
+      "path": "document-store.js",
+      "bytes": 22193,
+      "sha256": "1071d79aef4cf170a2b3d6dd456c0ff425fc6212a64b8f2f78c6b27075868830"
+    },
+    {
+      "path": "live-documents.js",
+      "bytes": 126955,
+      "sha256": "dfdfe9ea28cf6f30843e3ceb1f7b319967c9cc46468f2d56ff995b1b86e2f920"
+    },
+    {
+      "path": "text-codec.js",
+      "bytes": 6751,
+      "sha256": "25858149adb807df6169cbacb6522caf93d553d01b9c466effc95d3e335335a8"
+    },
+    {
+      "path": "safe-file.js",
+      "bytes": 11409,
+      "sha256": "c279791eb8b7969ddf74df271b815d8372c99ed4173a8986e9242a7124a7d5aa"
+    },
+    {
+      "path": "reading-position-store.js",
+      "bytes": 23027,
+      "sha256": "c88aca323a66cc0fe4a6e6bc6e86343537ffb9aaa4c720f1dd0094976f442ab1"
+    },
+    {
+      "path": "native-worker-lease.js",
+      "bytes": 13875,
+      "sha256": "ada391862054c4b3d88fa47723658c443eb6fe22644a0b666eb453c8f923723e"
+    },
+    {
+      "path": "native-worker-path.ps1",
+      "bytes": 4081,
+      "sha256": "0534a5a275cb20f4960feb2554d5b1ac6b383999a5fb60e3789df6ddd702411b"
+    },
+    {
+      "path": "native/file-worker.exe",
+      "bytes": 24576,
+      "sha256": "dbffe05a21ebfaf3af9be48ce5bf2f4010dc6d4ffa6f1dea1197080c391c6558"
+    },
+    {
+      "path": "native/file-worker.exe.build.json",
+      "bytes": 410,
+      "sha256": "33be415a5e9a590979ab9bfad0ab31ceb43494121624174ba145b372bd3b19a1"
+    },
+    {
+      "path": "wechat-api.js",
+      "bytes": 13454,
+      "sha256": "a5cd5e52d099926669068632026ac9737eb0d10675042dc2cf08defbd2f29f89"
+    },
+    {
+      "path": "wechat-transport.js",
+      "bytes": 7874,
+      "sha256": "9f77d1e345ac0e98f63d6f10ee6ffcb69d99b812195e420fdace6d98285c48e2"
+    },
+    {
+      "path": "wechat-credentials.js",
+      "bytes": 12073,
+      "sha256": "7127ad7c09acd82d2553fef963812ee52e526ae10db706eb7a3f1ed48bf2ab14"
+    },
+    {
+      "path": "wechat-draft-service.js",
+      "bytes": 51493,
+      "sha256": "0265081bca0041d75486813c85f85e86ea7e7428a3be1515a22f084a3b05ab12"
+    },
+    {
+      "path": "capped-read.js",
+      "bytes": 1469,
+      "sha256": "f61aecc7cf4263c80084496195a547118f5e0bc6175f95d93a9837aae7bacda0"
+    },
+    {
+      "path": "data-image-bytes.js",
+      "bytes": 2199,
+      "sha256": "ddf5e44b1608c440f542b683c4678dc7b67db2bffb9982047423e5c760276d7f"
+    },
+    {
+      "path": "data-images.cjs",
+      "bytes": 6755,
+      "sha256": "c9dea0f56324fdb9a5b2c61e797f224eae3815261b7bd519bac10d8278c1b97b"
+    },
+    {
+      "path": "package.json",
+      "bytes": 20,
+      "sha256": "dbf8353f77358bc12169b7bb7301e1978d5b503e002ee927229a8993672818fc"
+    }
+  ]
+}

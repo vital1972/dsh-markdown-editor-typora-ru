@@ -1,0 +1,4 @@
+# Русский форк dsh-markdown-editor-typora: подключаем плагин в слой профиля.
+- insert:
+    - id: markdown-editor-ru
+      name: dsh-markdown-editor-typora-ru
