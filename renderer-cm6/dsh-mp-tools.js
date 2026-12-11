@@ -632,6 +632,11 @@
     aiBtn.dataset.section = 'ai';
     aiBtn.setAttribute('aria-label', '\u0421\u043F\u0440\u043E\u0441\u0438\u0442\u044C \u0418\u0418 (Ctrl+Alt+E)');
     bar.appendChild(aiBtn);
+    // Разблокировать запись: снимает блокировку инструментов записи MarkPilot,
+    // пока в диалоге есть цитата (до следующей новой цитаты).
+    var unlockBtn = makeBarButton('\uD83D\uDD13', '\u0420\u0430\u0437\u0431\u043B\u043E\u043A\u0438\u0440\u043E\u0432\u0430\u0442\u044C \u0437\u0430\u043F\u0438\u0441\u044C', null);
+    unlockBtn.setAttribute('data-role', 'unlock');
+    bar.appendChild(unlockBtn);
 
     root.appendChild(panel);
     root.appendChild(bar);
@@ -654,6 +659,12 @@
         col.textContent = nowCollapsed ? '\u2303' : '\u2304';
         col.title = nowCollapsed ? '\u0420\u0430\u0437\u0432\u0435\u0440\u043D\u0443\u0442\u044C \u043F\u0430\u043D\u0435\u043B\u044C \u0438\u043D\u0441\u0442\u0440\u0443\u043C\u0435\u043D\u0442\u043E\u0432' : '\u0421\u0432\u0435\u0440\u043D\u0443\u0442\u044C \u043F\u0430\u043D\u0435\u043B\u044C \u0438\u043D\u0441\u0442\u0440\u0443\u043C\u0435\u043D\u0442\u043E\u0432';
         if (nowCollapsed) closePanel();
+        return;
+      }
+      var unlock = target.closest('.mp-tools__btn[data-role="unlock"]');
+      if (unlock) {
+        if (!window.hostApi || typeof window.hostApi.invoke !== 'function') { flash('\u0425\u043E\u0441\u0442 \u043D\u0435\u0434\u043E\u0441\u0442\u0443\u043F\u0435\u043D'); return; }
+        window.hostApi.invoke('release-lock').then(function () { flash('\u0417\u0430\u043F\u0438\u0441\u044C \u0440\u0430\u0437\u0431\u043B\u043E\u043A\u0438\u0440\u043E\u0432\u0430\u043D\u0430'); }, function (e) { flash('\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C: ' + String(e && e.message ? e.message : e)); });
         return;
       }
       if (target.closest('.mp-tools__btn[data-section]')) {

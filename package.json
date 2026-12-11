@@ -1,6 +1,6 @@
 {
   "name": "dsh-markdown-editor-typora-ru",
-  "version": "2.1.17-ru.1",
+  "version": "2.1.17-ru.2",
   "description": "Русская версия Markdown-редактора MarkPilot (CodeMirror 6) для DeepSeek Harness: правый боковой редактор с предпросмотром в реальном времени, формулами KaTeX, диаграммами Mermaid, таблицами, хранением черновиков и публикацией в WeChat. Форк dsh-markdown-editor-typora 2.1.17 (MIT).",
   "license": "MIT",
   "type": "module",
